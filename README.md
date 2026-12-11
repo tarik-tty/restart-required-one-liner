@@ -24,6 +24,12 @@ node index.js
 
 The same line is in `line.txt` (the brief says no code is required; the program form is provided so the entry also works as a normal make.fun code bundle).
 
+## Files
+
+- `line.txt` — the one-liner (the entry)
+- `index.js` — the popup program (`node index.js`)
+- `main.py` — the same popup, runnable with `python3 main.py`
+
 ## Bounty
 
 - Bounty: https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7
