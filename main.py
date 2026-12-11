@@ -30,5 +30,17 @@ def main() -> None:
     print(LINE)
 
 
+VERSION = "1.0"
+
+
+def show_version() -> None:
+    print("restart-required-one-liner " + VERSION)
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+
+    if "--version" in sys.argv[1:]:
+        show_version()
+    else:
+        main()
