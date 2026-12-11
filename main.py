@@ -14,6 +14,11 @@ LINE = (
 
 
 def main() -> None:
+    import sys
+
+    if "--plain" in sys.argv[1:]:
+        print(LINE)
+        return
     print("+" + "-" * 62 + "+")
     print("| Restart required to install updates.                   |")
     print("| Your 40 unsaved tabs will now close.                  |")
